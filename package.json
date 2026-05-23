@@ -1,0 +1,26 @@
+{
+  "name": "group9-easybuy-dbs",
+  "version": "1.0.0",
+  "description": "Group 9 — Database Systems (DBS) module: PostgreSQL schema for EasyBuy (separate from WEB repo)",
+  "private": true,
+  "scripts": {
+    "db:create": "bash scripts/create-db.sh",
+    "db:migrate": "npx prisma migrate dev",
+    "db:deploy": "npx prisma migrate deploy",
+    "db:generate": "npx prisma generate",
+    "db:seed": "node prisma/seed.js",
+    "db:studio": "npx prisma studio",
+    "db:reset": "npx prisma migrate reset"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "prisma": "^5.22.0"
+  }
+}
